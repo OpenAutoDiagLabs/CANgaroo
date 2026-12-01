@@ -110,6 +110,7 @@ On Windows, Cangaroo includes native support for adapters running the **gs_usb**
 *   **Remote / Network CAN**: 
     *   [CANblaster](https://github.com/OpenAutoDiagLabs/CANblaster) (UDP)
     *   tcpcan / candlelight-over-ethernet
+    *   [CSS Electronics CANsub](https://www.csselectronics.com/products/can-fd-usb-interface-ethernet-cansub-2) (Linux: SocketCAN via the [CANsub daemon or the python-can-cansub bridge](https://canlogger.csselectronics.com/cansub-intro/software-tools/socketcan/))
 
 ### Setup Instructions
 
